@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "id": "local.finnhub-us-quote",
+  "version": "1.1.0",
+  "name": "Finnhub 美股行情",
+  "description": "使用 Finnhub 查美股最新报价，使用 Twelve Data 查指定日期收盘价或近 30 天走势。",
+  "author": {
+    "name": "Tang908",
+    "url": "https://github.com/Tang908"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/Tang908/maibot-finnhub-quote",
+    "documentation": "https://github.com/Tang908/maibot-finnhub-quote#readme",
+    "issues": "https://github.com/Tang908/maibot-finnhub-quote/issues"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.22.1",
+    "max_version": "2.23.99"
+  },
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "tzdata",
+      "version_spec": ">=2024.1"
+    }
+  ],
+  "capabilities": [
+    "send.text"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN"
+  },
+  "plugin_type": "tool"
+}
